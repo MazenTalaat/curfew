@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Curfew</AssemblyName>
+    <RootNamespace>Curfew</RootNamespace>
+    <ApplicationIcon>Assets\curfew.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Product>Curfew</Product>
+    <AssemblyTitle>Curfew — shutdown timer</AssemblyTitle>
+    <Company>Curfew</Company>
+    <Copyright>Curfew</Copyright>
+    <!-- Run on .NET 9 or anything newer that is installed (e.g. .NET 10). -->
+    <RollForward>LatestMajor</RollForward>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <!-- DPI awareness is declared in app.manifest on purpose (WPF reads it from there). -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\curfew.ico" />
+    <Resource Include="Assets\curfew.png" />
+  </ItemGroup>
+
+</Project>

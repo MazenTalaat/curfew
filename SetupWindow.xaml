@@ -1,0 +1,64 @@
+<Window x:Class="Curfew.SetupWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Curfew Setup" Width="420" SizeToContent="Height"
+        WindowStyle="None" ResizeMode="CanMinimize" WindowStartupLocation="CenterScreen"
+        Icon="pack://application:,,,/Assets/curfew.ico"
+        Background="{DynamicResource B.Bg}" Foreground="{DynamicResource B.Text}"
+        FontFamily="{StaticResource UiFont}" FontSize="13"
+        UseLayoutRounding="True" SnapsToDevicePixels="True">
+
+  <WindowChrome.WindowChrome>
+    <WindowChrome CaptionHeight="44" ResizeBorderThickness="0" GlassFrameThickness="0,0,0,1"
+                  CornerRadius="0" UseAeroCaptionButtons="False"/>
+  </WindowChrome.WindowChrome>
+
+  <Border BorderBrush="{DynamicResource B.Line}" BorderThickness="1">
+    <DockPanel>
+      <Grid DockPanel.Dock="Top" Height="44">
+        <TextBlock Text="Setup" Margin="20,0,0,1" VerticalAlignment="Center"
+                   Foreground="{DynamicResource B.Muted}" FontSize="12.5"/>
+        <Button Style="{StaticResource CloseBtn}" Content="&#xE8BB;" HorizontalAlignment="Right"
+                VerticalAlignment="Top" Click="Close_Click"/>
+      </Grid>
+
+      <StackPanel Margin="28,4,28,28">
+        <Image Source="pack://application:,,,/Assets/curfew.png" Width="56" Height="56"
+               HorizontalAlignment="Left" RenderOptions.BitmapScalingMode="HighQuality"/>
+        <TextBlock x:Name="Heading" FontSize="22" FontWeight="SemiBold" Margin="0,16,0,0"/>
+        <TextBlock x:Name="Body" Foreground="{DynamicResource B.Muted}" Margin="0,6,0,0"
+                   TextWrapping="Wrap" LineHeight="19"/>
+
+        <StackPanel x:Name="OptionsPanel" Margin="0,22,0,0">
+          <Border Background="{DynamicResource B.Surface}" BorderBrush="{DynamicResource B.Line}"
+                  BorderThickness="1" CornerRadius="6" Padding="10,7">
+            <TextBlock x:Name="PathText" FontFamily="Consolas" FontSize="11.5"
+                       Foreground="{DynamicResource B.Muted}" TextTrimming="CharacterEllipsis"/>
+          </Border>
+          <CheckBox x:Name="DesktopSwitch" Style="{StaticResource Switch}" Margin="0,18,0,0" IsChecked="True">
+            <TextBlock Style="{StaticResource OptTitle}" Text="Desktop shortcut"/>
+          </CheckBox>
+          <CheckBox x:Name="AutostartSwitch" Style="{StaticResource Switch}" Margin="0,14,0,0">
+            <StackPanel>
+              <TextBlock Style="{StaticResource OptTitle}" Text="Start with Windows"/>
+              <TextBlock Style="{StaticResource OptSub}" Text="Waits quietly in the tray"/>
+            </StackPanel>
+          </CheckBox>
+        </StackPanel>
+
+        <TextBlock x:Name="ErrorText" Foreground="#E5484D" TextWrapping="Wrap" Margin="0,14,0,0"
+                   Visibility="Collapsed"/>
+
+        <Grid Margin="0,26,0,0">
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="10"/>
+            <ColumnDefinition/>
+          </Grid.ColumnDefinitions>
+          <Button x:Name="SecondaryBtn" Style="{StaticResource Secondary}" Height="44" Click="Secondary_Click"/>
+          <Button x:Name="PrimaryBtn" Grid.Column="2" Style="{StaticResource Primary}" Height="44" Click="Primary_Click"/>
+        </Grid>
+      </StackPanel>
+    </DockPanel>
+  </Border>
+</Window>

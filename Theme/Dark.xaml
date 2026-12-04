@@ -1,0 +1,27 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Color x:Key="C.Bg">#FF151514</Color>
+  <Color x:Key="C.Surface">#FF1E1E1C</Color>
+  <Color x:Key="C.Surface2">#FF292927</Color>
+  <Color x:Key="C.Line">#FF34332F</Color>
+  <Color x:Key="C.Text">#FFEDEBE6</Color>
+  <Color x:Key="C.Muted">#FF928F88</Color>
+  <Color x:Key="C.Faint">#FF57554F</Color>
+  <Color x:Key="C.Accent">#FFFF7A3D</Color>
+  <Color x:Key="C.AccentHover">#FFFF8D59</Color>
+  <Color x:Key="C.AccentPressed">#FFEB6A2E</Color>
+  <Color x:Key="C.OnAccent">#FF1A0D06</Color>
+
+  <SolidColorBrush x:Key="B.Bg" Color="{StaticResource C.Bg}"/>
+  <SolidColorBrush x:Key="B.Surface" Color="{StaticResource C.Surface}"/>
+  <SolidColorBrush x:Key="B.Surface2" Color="{StaticResource C.Surface2}"/>
+  <SolidColorBrush x:Key="B.Line" Color="{StaticResource C.Line}"/>
+  <SolidColorBrush x:Key="B.Text" Color="{StaticResource C.Text}"/>
+  <SolidColorBrush x:Key="B.Muted" Color="{StaticResource C.Muted}"/>
+  <SolidColorBrush x:Key="B.Faint" Color="{StaticResource C.Faint}"/>
+  <SolidColorBrush x:Key="B.Accent" Color="{StaticResource C.Accent}"/>
+  <SolidColorBrush x:Key="B.AccentHover" Color="{StaticResource C.AccentHover}"/>
+  <SolidColorBrush x:Key="B.AccentPressed" Color="{StaticResource C.AccentPressed}"/>
+  <SolidColorBrush x:Key="B.OnAccent" Color="{StaticResource C.OnAccent}"/>
+  <SolidColorBrush x:Key="B.Selection" Color="{StaticResource C.Accent}" Opacity="0.35"/>
+</ResourceDictionary>
