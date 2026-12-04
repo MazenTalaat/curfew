@@ -89,3 +89,7 @@ installer, otherwise it runs the timer. `--tray` starts it hidden in the tray, a
 - `tools/record_gif.py` records a window of a running process into a GIF, which is how the demos above were made.
 
 Settings live in `%APPDATA%\Curfew\settings.json`.
+
+## License
+
+[MIT](LICENSE)
