@@ -14,7 +14,8 @@ public partial class SetupWindow : Window
     {
         InitializeComponent();
         _uninstall = uninstall;
-        PathText.Text = Installer.Dir;
+        PathText.Text = @"%LOCALAPPDATA%\Programs\Curfew";
+        PathText.ToolTip = Installer.Dir;
 
         if (uninstall)
         {
